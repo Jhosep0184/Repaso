@@ -1,4 +1,4 @@
-package com.repaso.nomina;
+package co.edu.uptc.nomina;
 
 public class Main {
 
