@@ -7,7 +7,9 @@ Ejercicios y proyecto en Java, del 28 de diciembre al 5 de febrero.
 - `ejercicios/`: una carpeta por ejercicio, con el nombre `s<semana>-<tema>`.
 - `proyecto-final/`: una sola aplicación que crece cada semana.
 
-Cada carpeta es independiente: tiene su propio `src/` y se abre por separado en el editor.
+Cada ejercicio es un proyecto Maven independiente: tiene su propio `pom.xml` y se abre por separado en el editor.
+
+Para compilar y correr las pruebas, desde la carpeta del ejercicio: `mvn test`
 
 ## Ejercicios
 
